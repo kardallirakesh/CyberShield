@@ -1,0 +1,16 @@
+{
+  "name": "CYBERSHIELD — Cyber Incident Response",
+  "short_name": "CYBERSHIELD",
+  "description": "India-first cyber incident assistance platform. Cyber incidents. Clear actions. Immediate help.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#080e1b",
+  "theme_color": "#080e1b",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

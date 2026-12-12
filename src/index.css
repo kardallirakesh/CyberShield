@@ -1,0 +1,108 @@
+@import "tailwindcss";
+
+@theme {
+  --color-navy-950: #070b12;
+  --color-navy-900: #0b101b;
+  --color-navy-850: #111827;
+  --color-navy-800: #161f30;
+  --color-navy-700: #233047;
+  --color-slate-400: #9ca3af;
+  --color-slate-300: #d1d5db;
+  --color-shield-blue: #2563eb;
+  --color-shield-blue-hover: #1d4ed8;
+  --color-urgent-red: #dc2626;
+  --color-safe-green: #16a34a;
+  --color-warn-amber: #d97706;
+  --font-sans: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", "Helvetica Neue", Arial, system-ui, sans-serif;
+  --font-display: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Helvetica Neue", Arial, system-ui, sans-serif;
+}
+
+:root {
+  color-scheme: dark;
+  font-family: var(--font-sans);
+  font-size: 16px;
+  color: #f5f5f7;
+  background-color: #0b101b;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  overflow-x: clip;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  overflow-x: clip;
+  background-color: #0b101b;
+  color: #f5f5f7;
+  font-size: 1rem;
+  line-height: 1.55;
+  letter-spacing: -0.011em;
+}
+
+@media (min-width: 640px) {
+  body {
+    font-size: 1.0625rem;
+  }
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--font-display);
+  letter-spacing: -0.022em;
+}
+
+/* Accessible focus outlines */
+:focus-visible {
+  outline: 2px solid #60a5fa;
+  outline-offset: 2px;
+}
+
+/* Respect reduced motion preferences */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Clean print layout for downloadable / printable action plans */
+@media print {
+  body {
+    background: #ffffff !important;
+    color: #111827 !important;
+    font-size: 12pt;
+  }
+  .no-print {
+    display: none !important;
+  }
+  .print-card {
+    background: #ffffff !important;
+    color: #111827 !important;
+    border: 1px solid #d1d5db !important;
+    box-shadow: none !important;
+    break-inside: avoid;
+  }
+  .print-text-dark {
+    color: #111827 !important;
+  }
+  a {
+    color: #1d4ed8 !important;
+    text-decoration: underline !important;
+  }
+}
