@@ -1,8 +1,8 @@
-# CYBERSHIELD
+# CyberShield
 
 **Tagline:** Cyber incidents. Clear actions. Immediate help.
 
-CYBERSHIELD is an India-first, privacy-preserving cyber incident response web application built with React, TypeScript, Vite, Tailwind CSS, and Lucide React.
+CyberShield is an India-first, privacy-preserving cyber incident response web application built with React, TypeScript, Vite, Tailwind CSS, and Lucide React.
 
 ## Core Principles
 
